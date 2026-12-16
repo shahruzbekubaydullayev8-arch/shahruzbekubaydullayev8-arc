@@ -1,12 +1,12 @@
 <!-- Animatsiyali to'lqinli sarlavha -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Assalomu%20Alaykum!&fontSize=45&fontColor=00f2fe&animation=twinkling&fontAlignY=35&desc=Mening%20GitHub%20olamimga%20xush%20kelibsiz!&descAlignY=58&descSize=20" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Assalomu%20Alaykum!&fontSize=45&fontColor=00f2fe&animation=twinkling&fontAlignY=35&desc=ubaydullayevuz%20%7C%20GitHub%20Profilim&descAlignY=58&descSize=20" width="100%" />
 </div>
 
 <!-- Yozilib-o'chadigan (Typing) animatsiya -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=80&lines=Python+%26+Web+Dasturchi+%F0%9F%92%BB;Interaktiv+Ta'lim+Platformalari+Yaratuvchisi+%F0%9F%9A%80;O'yinlar+va+Algoritmlar+Ishqibozi+%F0%9F%8E%AE" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=80&lines=Python+%26+Web+Dasturchi+%F0%9F%92%BB;Interaktiv+Ta'lim+Platformalari+Yaratuvchisi+%F0%9F%9A%80;O'yinlar,+BSB/CHSB+va+Algoritmlar+%F0%9F%8E%AE" alt="Typing SVG" />
   </a>
 </div>
 
@@ -19,7 +19,7 @@
 
 - 🔭 Hozirda **Web dasturlash** va **interaktiv o'quv platformalari** yaratish ustida ishlayapman.
 - 🌱 **Python**, **JavaScript**, **HTML/CSS** va zamonaviy web texnologiyalarni chuqur o'rganmoqdaman.
-- 🎓 O'quvchilar uchun qiziqarli **BSB/CHSB test tizimlari**, **brauzer o'yinlari** va foydali ilovalar ishlab chiqaman.
+- 🎓 O'quvchilar uchun **BSB/CHSB test tizimlari**, **brauzer o'yinlari** va foydali web ilovalar ishlab chiqaman.
 - ⚡ Qiziqishlarim: *Dasturlash, 3D web o'yinlar, AI video va algoritmik masalalar.*
 
 <br clear="right"/>
@@ -47,17 +47,17 @@
 ### 📊 Jonli GitHub Statistikasi
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SIZNING_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=00f2fe"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SIZNING_USERNAME&layout=compact&langs_count=8&theme=tokyonight&border_color=00f2fe"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ubaydullayevuz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=00f2fe"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ubaydullayevuz&layout=compact&langs_count=8&theme=tokyonight&border_color=00f2fe"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SIZNING_USERNAME&theme=tokyonight&border=00f2fe" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ubaydullayevuz&theme=tokyonight&border=00f2fe" />
 </div>
 
 <!-- Faollik grafigi (Activity Graph) -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SIZNING_USERNAME&theme=tokyo-night&area=true&hide_border=true" width="95%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ubaydullayevuz&theme=tokyo-night&area=true&hide_border=true" width="95%" />
 </div>
 
 ---
@@ -65,10 +65,10 @@
 ### 📫 Men bilan bog'lanish
 
 <div align="center">
-  <a href="https://t.me/SIZNING_TELEGRAM" target="_blank">
+  <a href="https://t.me/ubaydullayevuz" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
-  <a href="https://instagram.com/SIZNING_INSTAGRAM" target="_blank">
+  <a href="https://instagram.com/ubaydullayevuz" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="mailto:sizning.email@gmail.com">
